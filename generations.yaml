@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Smart_1"
+
+generations:
+  - name: "First Generation (HX11)"
+    start_year: 2022
+    end_year: null
+    description: "Battery-electric compact crossover on Geely's SEA platform, rear- or all-wheel drive."
