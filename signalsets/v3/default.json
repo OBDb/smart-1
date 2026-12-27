@@ -138,6 +138,18 @@
   "signals": [
     {"id": "SMART1_AVG_CHG_TIME_LEFT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "minutes" }, "name": "Average charging time left"}
   ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4801"}, "freq": 5,
+  "signals": [
+    {"id": "SMART1_HVBAT_SOC", "path": "Battery", "fmt": { "len": 16, "max": 100.002, "div": 500, "nullmax": 100.002, "unit": "percent" }, "name": "Battery state of charge", "suggestedMetric": "stateOfCharge"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4802"}, "freq": 1,
+  "signals": [
+    {"id": "SMART1_HVBAT_I", "path": "Battery", "fmt": { "len": 16, "max": 4915.1, "min": -1638.4, "div": 10, "add": -1638.4, "unit": "amps" }, "name": "Battery current", "suggestedMetric": "tractionBatteryCurrent"}
+  ]},
+{ "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4803"}, "freq": 5,
+  "signals": [
+    {"id": "SMART1_HVBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 480.01, "div": 100, "nullmax": 480.01, "unit": "volts" }, "name": "Battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
+  ]},
 { "hdr": "D016", "rax": "1EC6AE80", "pri": "1D", "tst": "35", "fcm1": true, "dbg": true, "cmd": {"22": "4804"}, "freq": 5,
   "signals": [
     {"id": "SMART1_HVBAT_INLET_T", "path": "Battery", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "HV battery coolant inlet temperature"}
